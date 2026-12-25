@@ -1,0 +1,18 @@
+# When a version tag such as v1.0 is pushed, build whatif-toon.zip and publish it as a release.
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - run: |
+          git clone --quiet --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GITHUB_REPOSITORY" src
+          git -C src archive --format=zip --prefix=whatif-toon/ -o "$PWD/whatif-toon.zip" HEAD
+          printf '%s\n' '**Download `whatif-toon.zip` below** (not "Source code"): it has the right folder name for Claude.' '' 'Install steps are on the [front page](https://github.com/yupsumit11/whatif-toon#install).' > notes.md
+          gh release create "$GITHUB_REF_NAME" whatif-toon.zip --repo "$GITHUB_REPOSITORY" --title "whatif-toon $GITHUB_REF_NAME" --notes-file notes.md

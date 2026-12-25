@@ -1,0 +1,130 @@
+{
+ "host": "en-US-BrianMultilingualNeural",
+ "rate": "+8%",
+ "pitch": "+0Hz",
+ "lead": 0.35,
+ "gaps": {
+  "f01": 0.14,
+  "f02": 0.85,
+  "f03": 0.75,
+  "f04": 0.55,
+  "f05": 0.55,
+  "f06": 0.45,
+  "f07": 0.55,
+  "f08": 0.7,
+  "f09": 4.4,
+  "f11": 0.35,
+  "f12": 0.45,
+  "f13": 0.55,
+  "f14": 1.75,
+  "f15": 0.45,
+  "f16": 0.6,
+  "f17": 1.5,
+  "f18a": 0.3,
+  "f18b": 0.55,
+  "f19": 1.1,
+  "f20": 3.4
+ },
+ "lines": [
+  {
+   "id": "f01",
+   "voice": "host",
+   "text": "It's three in the morning, and your whole town is holding one rope."
+  },
+  {
+   "id": "f02",
+   "voice": "host",
+   "text": "On the other end... is the Moon."
+  },
+  {
+   "id": "f03",
+   "voice": "host",
+   "text": "Let's go back. One thousand nights."
+  },
+  {
+   "id": "f04",
+   "voice": "host",
+   "text": "This is your job. You hold the Moon."
+  },
+  {
+   "id": "f05",
+   "voice": "host",
+   "text": "Same roof. Same rope. Same red mittens your grandma wore."
+  },
+  {
+   "id": "f06",
+   "voice": "host",
+   "text": "She gave you two rules. Never let go. And never tell anyone."
+  },
+  {
+   "id": "f07",
+   "voice": "host",
+   "text": "So you don't. Night forty. Night three hundred. Night seven hundred and twelve."
+  },
+  {
+   "id": "f08",
+   "voice": "host",
+   "text": "Everyone thinks you're a weird kid flying a kite in the dark."
+  },
+  {
+   "id": "f09",
+   "voice": "host",
+   "text": "Then, on night one thousand... your nose starts to itch."
+  },
+  {
+   "id": "f11",
+   "voice": "host",
+   "text": "The rope's gone. The Moon is leaving. And you grab it at the very last second."
+  },
+  {
+   "id": "f12",
+   "voice": "host",
+   "text": "It drags you over the rooftops, through the laundry, and down the main street."
+  },
+  {
+   "id": "f13",
+   "voice": "host",
+   "text": "You pull with everything you've got. But one pair of mittens can't stop the Moon."
+  },
+  {
+   "id": "f14",
+   "voice": "host",
+   "text": "So you break rule number two."
+  },
+  {
+   "id": "f15",
+   "voice": "host",
+   "text": "One window lights up. Then ten. Then all of them."
+  },
+  {
+   "id": "f16",
+   "voice": "host",
+   "text": "Nobody laughs. They just grab the rope."
+  },
+  {
+   "id": "f17",
+   "voice": "host",
+   "text": "And inch by inch, they pull the Moon back home."
+  },
+  {
+   "id": "f18a",
+   "voice": "host",
+   "text": "Now here's the true part. The real Moon is slipping away. An inch and a half, every single year."
+  },
+  {
+   "id": "f18b",
+   "voice": "host",
+   "text": "Scientists measure it with lasers. They say it's the tides."
+  },
+  {
+   "id": "f19",
+   "voice": "host",
+   "text": "You say it was one sneeze."
+  },
+  {
+   "id": "f20",
+   "voice": "host",
+   "text": "Night one thousand and one. There's a small kid on your roof."
+  }
+ ]
+}

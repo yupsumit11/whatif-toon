@@ -1,0 +1,10 @@
+{
+  "name": "whatif-toon-tools",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "puppeteer-core": "^24.43.1",
+    "three": "^0.187.0"
+  }
+}
